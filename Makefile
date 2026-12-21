@@ -20,4 +20,4 @@ wave: sim
 	$(GTKWAVE) $(VCD_FILE) &
 
 clean:
-	rm -f $(SIM_BIN) $(VCD_FILE) a.out result.zip
+	rm -f $(SIM_BIN) $(VCD_FILE)
